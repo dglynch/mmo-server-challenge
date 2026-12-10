@@ -60,7 +60,7 @@ gdxTeaVM {
 }
 
 // For backwards compatibility with the earlier run and build tasks.
-tasks.register("run"){
+tasks.register("run") {
   dependsOn("gdx_teavm_web_wasm_release_run")
 }
 build.dependsOn("gdx_teavm_web_wasm_release_build")

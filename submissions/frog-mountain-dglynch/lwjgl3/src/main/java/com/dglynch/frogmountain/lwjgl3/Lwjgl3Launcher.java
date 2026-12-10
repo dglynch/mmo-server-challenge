@@ -3,13 +3,13 @@ package com.dglynch.frogmountain.lwjgl3;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.scenes.scene2d.utils.UIUtils;
-import org.lwjgl.glfw.GLFW;
 import com.dglynch.frogmountain.Main;
+import org.lwjgl.glfw.GLFW;
 
 /** Launches the desktop (LWJGL3) application. */
 public class Lwjgl3Launcher {
     public static void main(String[] args) {
-        if (UIUtils.isLinux){
+        if (UIUtils.isLinux) {
             // Prefer X11 when on Linux and there is a display.
             // Doing this may be required to Snap-package this application or to publish via Steam.
             // It may require XWayland, a compatibility layer, on machines using Wayland.

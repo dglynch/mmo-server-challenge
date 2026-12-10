@@ -1,8 +1,8 @@
 package com.dglynch.frogmountain.teavm;
 
-import com.github.xpenatan.gdx.teavm.backends.web.WebApplicationConfiguration;
-import com.github.xpenatan.gdx.teavm.backends.web.WebApplication;
 import com.dglynch.frogmountain.Main;
+import com.github.xpenatan.gdx.teavm.backends.web.WebApplication;
+import com.github.xpenatan.gdx.teavm.backends.web.WebApplicationConfiguration;
 
 /**
  * Launches the TeaVM/HTML application.
@@ -16,7 +16,7 @@ public class TeaVMLauncher {
         //// If width and height are both 0, then the app will use all available space.
         config.width = 0;
         config.height = 0;
-        
+
         new WebApplication(new Main(), config);
     }
 }
