@@ -6,7 +6,6 @@ import com.badlogic.gdx.scenes.scene2d.utils.UIUtils;
 import com.dglynch.frogmountain.Main;
 import org.lwjgl.glfw.GLFW;
 
-/** Launches the desktop (LWJGL3) application. */
 public class Lwjgl3Launcher {
     public static void main(String[] args) {
         if (UIUtils.isLinux) {
@@ -18,7 +17,6 @@ public class Lwjgl3Launcher {
             if (display != null && !display.isEmpty()) GLFW.glfwInitHint(GLFW.GLFW_PLATFORM, GLFW.GLFW_PLATFORM_X11);
         }
 
-        // Creates a new Lwjgl3Application that runs your main class with the specified configuration.
         createApplication();
     }
 

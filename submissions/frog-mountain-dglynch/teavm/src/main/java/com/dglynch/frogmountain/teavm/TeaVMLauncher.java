@@ -4,9 +4,6 @@ import com.dglynch.frogmountain.Main;
 import com.github.xpenatan.gdx.teavm.backends.web.WebApplication;
 import com.github.xpenatan.gdx.teavm.backends.web.WebApplicationConfiguration;
 
-/**
- * Launches the TeaVM/HTML application.
- */
 public class TeaVMLauncher {
     public static void main(String[] args) {
         WebApplicationConfiguration config = new WebApplicationConfiguration("canvas");

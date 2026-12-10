@@ -18,14 +18,6 @@ dependencies {
 
 }
 
-/// The tasks set up for debugging are gdx_teavm_web_js_build and gdx_teavm_web_js_run .
-/// These auto-build and reload changed sources; they don't obfuscate their output.
-/// The tasks for releases are gdx_teavm_web_js_release_build, gdx_teavm_web_js_release_run,
-/// gdx_teavm_web_wasm_release_build, and gdx_teavm_web_wasm_release_run .
-/// The build tasks will place a build in build/dist/js/release/webapp or build/dist/wasm/release/webapp .
-/// The run tasks (including debug) will provide a link to click in the build output.
-/// The run tasks won't end on their own; you can open the link multiple times until you stop the build.
-
 gdxTeaVM {
   assets.from(rootProject.files('assets'))
 
@@ -59,7 +51,6 @@ gdxTeaVM {
   }
 }
 
-// For backwards compatibility with the earlier run and build tasks.
 tasks.register("run") {
   dependsOn("gdx_teavm_web_wasm_release_run")
 }
