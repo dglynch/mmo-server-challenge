@@ -6,7 +6,6 @@ java.targetCompatibility = 25
 compileJava.options.release.set(25)
 
 application.mainClass = 'com.dglynch.frogmountain.server.ServerLauncher'
-application.applicationName = appName
 eclipse.project.name = appName + '-server'
 
 dependencies {
@@ -14,7 +13,6 @@ dependencies {
 }
 
 jar {
-  archiveBaseName.set(appName)
 // the duplicatesStrategy matters starting in Gradle 7.0; this setting works.
   duplicatesStrategy = DuplicatesStrategy.EXCLUDE
   dependsOn configurations.runtimeClasspath
