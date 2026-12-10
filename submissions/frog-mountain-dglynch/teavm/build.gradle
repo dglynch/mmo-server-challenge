@@ -7,10 +7,8 @@ plugins {
 
 eclipse.project.name = appName + "-teavm"
 
-// This must be at least 17, and no lower than the JDK version this project is built with.
-java.targetCompatibility = "17"
-// This should probably be equal to targetCompatibility, above. This only affects the TeaVM module.
-java.sourceCompatibility = "17"
+java.targetCompatibility = "25"
+java.sourceCompatibility = "25"
 
 dependencies {
   implementation "com.github.xpenatan.gdx-teavm:backend-web:$gdxTeaVMVersion"
