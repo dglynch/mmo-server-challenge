@@ -6,7 +6,6 @@ java.targetCompatibility = 25
 compileJava.options.release.set(25)
 
 application.mainClass = 'com.dglynch.frogmountain.server.ServerLauncher'
-eclipse.project.name = appName + '-server'
 
 dependencies {
   implementation project(':shared')

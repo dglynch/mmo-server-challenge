@@ -3,7 +3,6 @@ plugins {
 }
 
 application.mainClass = 'com.dglynch.frogmountain.lwjgl3.Lwjgl3Launcher'
-eclipse.project.name = appName + '-lwjgl3'
 java.sourceCompatibility = 25
 java.targetCompatibility = 25
 compileJava.options.release.set(25)
