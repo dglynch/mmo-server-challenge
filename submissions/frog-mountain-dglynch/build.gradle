@@ -10,10 +10,6 @@ configure(subprojects) {
   tasks.withType(JavaCompile).configureEach {
     options.release.set(25)
   }
-
-  compileJava {
-    options.incremental = true
-  }
 }
 
 subprojects {
