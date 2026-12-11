@@ -22,4 +22,6 @@ repositories {
 dependencies {
     implementation(libs.spotless)
     implementation(libs.openjavaformat)
+    implementation(libs.errorprone.gradle.plugin)
+    implementation(libs.nullaway.gradle.plugin)
 }
