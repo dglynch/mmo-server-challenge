@@ -2,7 +2,3 @@ dependencies {
   api "com.badlogicgames.gdx:gdx:$gdxVersion"
   api project(':shared')
 }
-
-jar {
-  duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-}
