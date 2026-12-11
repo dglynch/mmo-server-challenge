@@ -1,6 +1,6 @@
 [versions]
 gdx = "1.14.2"
-gdx-teavm = "1.6.2"
+gdx-teavm = "1.7.1"
 lwjgl = "3.4.3"
 slf4j = "2.0.20"
 
