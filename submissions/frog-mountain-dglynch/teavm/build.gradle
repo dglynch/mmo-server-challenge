@@ -17,7 +17,9 @@ dependencies {
 }
 
 gdxTeaVM {
-  assets.from(rootProject.files('assets'))
+  assets.from(configurations.runtimeClasspath.allDependencies
+    .withType(ProjectDependency)
+    .collect { project(it.path).tasks.named('processResources') })
 
   /// You can add additional classes or packages that need reflection here.
   //reflection.add("com.dglynch.frogmountain.reflect")
