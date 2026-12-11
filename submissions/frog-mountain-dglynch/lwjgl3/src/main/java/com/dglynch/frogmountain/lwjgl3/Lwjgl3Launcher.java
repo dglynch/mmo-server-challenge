@@ -7,7 +7,7 @@ import com.dglynch.frogmountain.Main;
 import org.lwjgl.glfw.GLFW;
 
 public class Lwjgl3Launcher {
-    public static void main(String[] args) {
+    void main() {
         if (UIUtils.isLinux) {
             // Prefer X11 when on Linux and there is a display.
             // Doing this may be required to Snap-package this application or to publish via Steam.
