@@ -1,5 +1,5 @@
 configure(subprojects) {
-  apply plugin: 'java-library'
+  apply plugin: 'java'
   java.sourceCompatibility = 25
   java.targetCompatibility = 25
 

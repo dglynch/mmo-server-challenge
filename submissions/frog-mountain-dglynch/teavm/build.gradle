@@ -1,7 +1,6 @@
 import org.teavm.gradle.api.OptimizationLevel
 
 plugins {
-  id 'java'
   id("com.github.xpenatan.gdx-teavm") version "$gdxTeaVMVersion"
 }
 
