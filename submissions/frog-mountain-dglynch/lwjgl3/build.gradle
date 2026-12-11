@@ -3,9 +3,6 @@ plugins {
 }
 
 application.mainClass = 'com.dglynch.frogmountain.lwjgl3.Lwjgl3Launcher'
-java.sourceCompatibility = 25
-java.targetCompatibility = 25
-compileJava.options.release.set(25)
 
 dependencies {
   implementation "com.badlogicgames.gdx:gdx-backend-lwjgl3:$gdxVersion"

@@ -1,7 +1,15 @@
 configure(subprojects) {
   apply plugin: 'java'
-  java.sourceCompatibility = 25
-  java.targetCompatibility = 25
+
+  java {
+    toolchain {
+      languageVersion = JavaLanguageVersion.of(27)
+    }
+  }
+
+  tasks.withType(JavaCompile).configureEach {
+    options.release.set(25)
+  }
 
   compileJava {
     options.incremental = true

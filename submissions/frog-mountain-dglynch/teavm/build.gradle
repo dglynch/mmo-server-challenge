@@ -4,9 +4,6 @@ plugins {
   id("com.github.xpenatan.gdx-teavm") version "$gdxTeaVMVersion"
 }
 
-java.targetCompatibility = "25"
-java.sourceCompatibility = "25"
-
 dependencies {
   implementation "com.github.xpenatan.gdx-teavm:backend-web:$gdxTeaVMVersion"
   implementation project(':core')
