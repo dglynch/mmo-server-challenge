@@ -4,8 +4,10 @@ gdx-teavm = "1.7.1"
 ktfmt = "0.65.1"
 lwjgl = "3.4.3"
 openjavaformat = "21.1.4"
+rainbowgum = "1.0.1"
 slf4j = "2.0.20"
 spotless = "8.12.0"
+teavm = "0.17.1"
 
 [libraries]
 gdx-core = { module = "com.badlogicgames.gdx:gdx", version.ref = "gdx" }
@@ -19,8 +21,11 @@ lwjgl-openal = { module = "org.lwjgl:lwjgl-openal", version.ref = "lwjgl" }
 lwjgl-opengl = { module = "org.lwjgl:lwjgl-opengl", version.ref = "lwjgl" }
 lwjgl-stb = { module = "org.lwjgl:lwjgl-stb", version.ref = "lwjgl" }
 openjavaformat = { module = "dev.openjavaformat.java-format:dev.openjavaformat.java-format.gradle.plugin", version.ref = "openjavaformat" }
+rainbowgum = { module = "io.jstach.rainbowgum:rainbowgum", version.ref = "rainbowgum" }
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
 slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
 spotless = { module = "com.diffplug.spotless:spotless-plugin-gradle", version.ref = "spotless" }
+teavm-extras-slf4j = { module = "org.teavm:teavm-extras-slf4j", version.ref = "teavm" }
 
 [plugins]
 gdx-teavm = { id = "com.github.xpenatan.gdx-teavm", version.ref = "gdx-teavm" }

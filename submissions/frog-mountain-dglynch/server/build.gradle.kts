@@ -5,4 +5,7 @@ plugins {
 
 application { mainClass = "com.dglynch.frogmountain.server.ServerLauncher" }
 
-dependencies { implementation(project(":shared")) }
+dependencies {
+    implementation(project(":shared"))
+    runtimeOnly(libs.rainbowgum)
+}

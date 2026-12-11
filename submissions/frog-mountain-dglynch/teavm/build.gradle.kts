@@ -8,6 +8,7 @@ plugins {
 dependencies {
     implementation(libs.gdx.teavm.backend.web)
     implementation(project(":core"))
+    implementation(libs.teavm.extras.slf4j)
     teavm(libs.slf4j.simple)
 }
 

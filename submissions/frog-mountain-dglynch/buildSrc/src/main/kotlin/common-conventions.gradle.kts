@@ -28,3 +28,7 @@ spotless {
         ktfmt(libs.findVersion("ktfmt").get().requiredVersion).kotlinlangStyle()
     }
 }
+
+dependencies {
+    compileOnly(libs.findLibrary("slf4j-api").get())
+}

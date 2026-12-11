@@ -5,9 +5,15 @@ import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.scenes.scene2d.utils.UIUtils;
 import com.dglynch.frogmountain.Main;
 import org.lwjgl.glfw.GLFW;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class Lwjgl3Launcher {
+    private static final Logger LOGGER = LoggerFactory.getLogger(Lwjgl3Launcher.class);
+
     void main() {
+        LOGGER.info("Launched Frog Mountain desktop game client");
+
         if (UIUtils.isLinux) {
             // Prefer X11 when on Linux and there is a display.
             // Doing this may be required to Snap-package this application or to publish via Steam.

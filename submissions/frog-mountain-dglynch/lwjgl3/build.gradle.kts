@@ -9,6 +9,7 @@ dependencies {
     implementation(libs.gdx.backend.lwjgl3)
     implementation(variantOf(libs.gdx.platform) { classifier("natives-desktop") })
     implementation(project(":core"))
+    runtimeOnly(libs.rainbowgum)
 
     constraints {
         implementation(libs.lwjgl.core)
