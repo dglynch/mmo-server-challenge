@@ -22,15 +22,11 @@ dependencies {
   }
 }
 
-run {
-  jvmArgs += "--enable-native-access=ALL-UNNAMED"
-  jvmArgs += "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED"
-  jvmArgs += ["--sun-misc-unsafe-memory-access=deny"]
-}
-
-// These two blocks duplicate the settings for the run task, but should apply to the built JAR.
-application.applicationDefaultJvmArgs += ["--enable-native-access=ALL-UNNAMED", "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED"]
-application.applicationDefaultJvmArgs += ["--sun-misc-unsafe-memory-access=deny"]
+application.applicationDefaultJvmArgs += [
+  "--enable-native-access=ALL-UNNAMED",
+  "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED",
+  "--sun-misc-unsafe-memory-access=deny",
+]
 
 tasks.withType(JavaExec.class).configureEach {
   environment("__GL_THREADED_OPTIMIZATIONS", 0)
