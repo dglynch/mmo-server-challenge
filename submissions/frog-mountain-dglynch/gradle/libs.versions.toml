@@ -2,6 +2,7 @@
 gdx = "1.14.2"
 gdx-teavm = "1.6.2"
 lwjgl = "3.4.3"
+slf4j = "2.0.20"
 
 [libraries]
 gdx-core = { module = "com.badlogicgames.gdx:gdx", version.ref = "gdx" }
@@ -14,6 +15,7 @@ lwjgl-jemalloc = { module = "org.lwjgl:lwjgl-jemalloc", version.ref = "lwjgl" }
 lwjgl-openal = { module = "org.lwjgl:lwjgl-openal", version.ref = "lwjgl" }
 lwjgl-opengl = { module = "org.lwjgl:lwjgl-opengl", version.ref = "lwjgl" }
 lwjgl-stb = { module = "org.lwjgl:lwjgl-stb", version.ref = "lwjgl" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
 
 [plugins]
 gdx-teavm = { id = "com.github.xpenatan.gdx-teavm", version.ref = "gdx-teavm" }
