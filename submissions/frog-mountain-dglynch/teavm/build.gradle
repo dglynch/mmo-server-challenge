@@ -19,9 +19,6 @@ gdxTeaVM {
     .withType(ProjectDependency)
     .collect { project(it.path).tasks.named('processResources') })
 
-  /// You can add additional classes or packages that need reflection here.
-  //reflection.add("com.dglynch.frogmountain.reflect")
-
   webDefaults {
     mainClass.set("com.dglynch.frogmountain.teavm.TeaVMLauncher")
     htmlTitle.set(appName)
