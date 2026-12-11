@@ -17,7 +17,7 @@ gdxTeaVM {
 
   webDefaults {
     mainClass.set("com.dglynch.frogmountain.teavm.TeaVMLauncher")
-    htmlTitle.set(appName)
+    htmlTitle.set("Frog Mountain")
   }
 
   js {
