@@ -22,16 +22,12 @@ dependencies {
   }
 }
 
-def os = System.properties['os.name'].toLowerCase(Locale.ROOT)
-
 run {
 // You can uncomment the next line if your IDE claims a build failure even when the app closed properly.
   //setIgnoreExitValue(true)
   jvmArgs += "--enable-native-access=ALL-UNNAMED"
   jvmArgs += "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED"
   jvmArgs += ["--sun-misc-unsafe-memory-access=deny"]
-// On macOS, we need to set this for the run task to allow debugging in IDEA or AS to work.
-  if (os.contains('mac')) jvmArgs += "-XstartOnFirstThread"
 }
 
 // These two blocks duplicate the settings for the run task, but should apply to the built JAR.
