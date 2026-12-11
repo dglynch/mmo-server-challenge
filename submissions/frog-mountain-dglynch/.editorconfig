@@ -10,8 +10,5 @@ insert_final_newline = true
 [*.{java,scala,groovy,kt,kts}]
 indent_size = 4
 
-[*.gradle]
-indent_size = 2
-
 [*.md]
 trim_trailing_whitespace = false
