@@ -3,9 +3,7 @@ plugins {
     application
 }
 
-application {
-    mainClass = "com.dglynch.frogmountain.lwjgl3.Lwjgl3Launcher"
-}
+application { mainClass = "com.dglynch.frogmountain.lwjgl3.Lwjgl3Launcher" }
 
 dependencies {
     implementation(libs.gdx.backend.lwjgl3)
@@ -23,13 +21,12 @@ dependencies {
 }
 
 application {
-    applicationDefaultJvmArgs = listOf(
-        "--enable-native-access=ALL-UNNAMED",
-        "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED",
-        "--sun-misc-unsafe-memory-access=deny",
-    )
+    applicationDefaultJvmArgs =
+        listOf(
+            "--enable-native-access=ALL-UNNAMED",
+            "--add-exports=java.base/jdk.internal.misc=ALL-UNNAMED",
+            "--sun-misc-unsafe-memory-access=deny",
+        )
 }
 
-tasks.withType<JavaExec>().configureEach {
-    environment("__GL_THREADED_OPTIMIZATIONS", 0)
-}
+tasks.withType<JavaExec>().configureEach { environment("__GL_THREADED_OPTIMIZATIONS", 0) }

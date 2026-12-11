@@ -13,9 +13,11 @@ dependencies {
 
 gdxTeaVM {
     assets.from(
-        configurations.runtimeClasspath.get().allDependencies
+        configurations.runtimeClasspath
+            .get()
+            .allDependencies
             .withType(ProjectDependency::class.java)
-            .map { project(it.path).tasks.named("processResources") }
+            .map { project(it.path).tasks.named("processResources") },
     )
 
     webDefaults {
@@ -45,10 +47,6 @@ gdxTeaVM {
     }
 }
 
-tasks.register("run") {
-    dependsOn("gdx_teavm_web_wasm_release_run")
-}
+tasks.register("run") { dependsOn("gdx_teavm_web_wasm_release_run") }
 
-tasks.named("build") {
-    dependsOn("gdx_teavm_web_wasm_release_build")
-}
+tasks.named("build") { dependsOn("gdx_teavm_web_wasm_release_build") }

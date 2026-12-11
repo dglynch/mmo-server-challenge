@@ -16,4 +16,10 @@ tasks.withType<JavaCompile>().configureEach {
 
 repositories {
     mavenCentral()
+    gradlePluginPortal()
+}
+
+dependencies {
+    implementation(libs.spotless)
+    implementation(libs.openjavaformat)
 }

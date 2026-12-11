@@ -1,6 +1,10 @@
 plugins {
     java
+    id("com.diffplug.spotless")
+    id("dev.openjavaformat.java-format")
 }
+
+val libs = extensions.getByType<VersionCatalogsExtension>().named("libs")
 
 java {
     toolchain {
@@ -14,4 +18,13 @@ tasks.withType<JavaCompile>().configureEach {
 
 repositories {
     mavenCentral()
+}
+
+spotless {
+    kotlin {
+        ktfmt(libs.findVersion("ktfmt").get().requiredVersion).kotlinlangStyle()
+    }
+    kotlinGradle {
+        ktfmt(libs.findVersion("ktfmt").get().requiredVersion).kotlinlangStyle()
+    }
 }
