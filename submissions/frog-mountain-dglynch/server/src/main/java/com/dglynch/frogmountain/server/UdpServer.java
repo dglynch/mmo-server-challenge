@@ -39,6 +39,8 @@ public class UdpServer {
         var nettyThreadCount = cpuCount == 1 ? 1 : cpuCount - 1;
         var ioHandlerFactory = IoUring.isAvailable() ? IoUringIoHandler.newFactory() : NioIoHandler.newFactory();
         var group = new MultiThreadIoEventLoopGroup(nettyThreadCount, ioHandlerFactory);
+        var cookies = new CookieService();
+        var sessions = new SessionRegistry(cookies, new WelcomeFactory());
 
         try {
             ChannelFactory<? extends DatagramChannel> channelFactory =
@@ -57,7 +59,7 @@ public class UdpServer {
                     .handler(new ChannelInitializer<DatagramChannel>() {
                         @Override
                         protected void initChannel(DatagramChannel datagramChannel) {
-                            datagramChannel.pipeline().addLast(new DatagramPacketHandler());
+                            datagramChannel.pipeline().addLast(new DatagramPacketHandler(cookies, sessions));
                         }
                     });
 

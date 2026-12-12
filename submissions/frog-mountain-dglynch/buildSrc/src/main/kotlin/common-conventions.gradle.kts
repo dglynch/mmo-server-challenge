@@ -1,4 +1,5 @@
 import net.ltgt.gradle.errorprone.errorprone
+import net.ltgt.gradle.nullaway.nullaway
 
 plugins {
     java
@@ -20,6 +21,9 @@ tasks.withType<JavaCompile>().configureEach {
     options.release = 25
     options.errorprone {
         disableAllChecks = true
+        nullaway {
+            handleTestAssertionLibraries = true
+        }
     }
 }
 
@@ -47,6 +51,14 @@ dependencies {
 
     compileOnly(libs.findLibrary("slf4j-api").get())
 
+    testImplementation(libs.findLibrary("assertj").get())
+    testImplementation(libs.findLibrary("junit-jupiter").get())
+    testRuntimeOnly(libs.findLibrary("junit-platform-launcher").get())
+
     errorprone(libs.findLibrary("errorprone-core").get())
     errorprone(libs.findLibrary("nullaway").get())
+}
+
+tasks.test {
+    useJUnitPlatform()
 }
