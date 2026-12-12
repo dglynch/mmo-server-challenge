@@ -6,6 +6,7 @@ gdx-teavm = "1.7.1"
 jspecify = "1.0.1"
 ktfmt = "0.65.1"
 lwjgl = "3.4.3"
+netty = "4.2.22.Final"
 nullaway = "0.14.4"
 nullaway-plugin = "3.3.0"
 openjavaformat = "21.1.4"
@@ -28,6 +29,7 @@ lwjgl-jemalloc = { module = "org.lwjgl:lwjgl-jemalloc", version.ref = "lwjgl" }
 lwjgl-openal = { module = "org.lwjgl:lwjgl-openal", version.ref = "lwjgl" }
 lwjgl-opengl = { module = "org.lwjgl:lwjgl-opengl", version.ref = "lwjgl" }
 lwjgl-stb = { module = "org.lwjgl:lwjgl-stb", version.ref = "lwjgl" }
+netty = { module = "io.netty:netty-all", version.ref = "netty" }
 nullaway = { module = "com.uber.nullaway:nullaway", version.ref = "nullaway" }
 nullaway-gradle-plugin = { module = "net.ltgt.gradle:gradle-nullaway-plugin", version.ref = "nullaway-plugin" }
 openjavaformat = { module = "dev.openjavaformat.java-format:dev.openjavaformat.java-format.gradle.plugin", version.ref = "openjavaformat" }
